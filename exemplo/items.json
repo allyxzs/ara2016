@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Medication reminder companion",
+   "benefit_pct": 78,
+   "privacy_risk_pct": 25,
+   "dignity_pct": 88,
+   "monthly_cost": 60
+  },
+  {
+   "name": "Fall detection with local sensors",
+   "benefit_pct": 92,
+   "privacy_risk_pct": 35,
+   "dignity_pct": 82,
+   "monthly_cost": 90
+  },
+  {
+   "name": "Video-call family robot",
+   "benefit_pct": 70,
+   "privacy_risk_pct": 55,
+   "dignity_pct": 76,
+   "monthly_cost": 120
+  },
+  {
+   "name": "Night-time hallway guide light robot",
+   "benefit_pct": 64,
+   "privacy_risk_pct": 18,
+   "dignity_pct": 90,
+   "monthly_cost": 75
+  },
+  {
+   "name": "Always-on camera monitoring",
+   "benefit_pct": 85,
+   "privacy_risk_pct": 95,
+   "dignity_pct": 38,
+   "monthly_cost": 110
+  }
+ ]
+}
